@@ -6,6 +6,7 @@ This directory contains versioned releases for the `software-engineering` proces
 
 | Version | Requires Kernel | Manifest | Archive | Description |
 | ------- | --------------- | -------- | ------- | ----------- |
+| `v4.1.0` | `>=0.130.0` | [`v4.1.0/manifest.json`](v4.1.0/manifest.json) | [`v4.1.0/software-engineering-v4.1.0.zip`](v4.1.0/software-engineering-v4.1.0.zip) | Standard software engineering process module governing requirements, bugs, house-keeping, tests, steps, features, roadmaps, and decisions. |
 | `v4.0.0` | `>=0.130.0` | [`v4.0.0/manifest.json`](v4.0.0/manifest.json) | [`v4.0.0/software-engineering-v4.0.0.zip`](v4.0.0/software-engineering-v4.0.0.zip) | Standard software engineering process module governing requirements, bugs, house-keeping, tests, steps, features, roadmaps, and decisions. |
 | `v3.9.0` | `>=0.123.0` | [`v3.9.0/manifest.json`](v3.9.0/manifest.json) | [`v3.9.0/software-engineering-v3.9.0.zip`](v3.9.0/software-engineering-v3.9.0.zip) | Standard software engineering process module governing requirements, bugs, house-keeping, tests, steps, features, roadmaps, and decisions. |
 | `v3.8.0` | `>=0.123.0` | [`v3.8.0/manifest.json`](v3.8.0/manifest.json) | [`v3.8.0/software-engineering-v3.8.0.zip`](v3.8.0/software-engineering-v3.8.0.zip) | Standard software engineering process module governing requirements, bugs, house-keeping, tests, steps, features, roadmaps, and decisions. |
