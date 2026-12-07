@@ -8,4 +8,5 @@ in git).
 
 | Version | Install | Manifest | Sump image |
 | ------- | ------- | -------- | ---------- |
+| `v0.1.2` | [`v0.1.2/README.md`](v0.1.2/README.md) | [`v0.1.2/manifest.json`](v0.1.2/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.2` |
 | `v0.1.1` | [`v0.1.1/README.md`](v0.1.1/README.md) | [`v0.1.1/manifest.json`](v0.1.1/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.1` |
