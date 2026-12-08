@@ -6,6 +6,8 @@ link; the installers themselves are the assets of the release
 `correlate-v<version>` of this repository (GitHub keeps no file over 100 MB
 in git).
 
+To install a Sump on a remote host over SSH from an image file, see [Install a Sump on a remote host over SSH](v0.1.2/README.md#install-a-sump-on-a-remote-host-over-ssh).
+
 | Version | Install | Manifest | Sump image |
 | ------- | ------- | -------- | ---------- |
 | `v0.1.2` | [`v0.1.2/README.md`](v0.1.2/README.md) | [`v0.1.2/manifest.json`](v0.1.2/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.2` |
