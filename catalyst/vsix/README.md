@@ -8,6 +8,7 @@ Install one with `code --install-extension <file>.vsix`.
 
 | Version | Requires Kernel | Manifest | Package | Name |
 | ------- | --------------- | -------- | ------- | ---- |
+| `v0.93.0` | `>=0.54.0` | [`v0.93.0/manifest.json`](v0.93.0/manifest.json) | [`v0.93.0/catalyst-host-vscode-v0.93.0.vsix`](v0.93.0/catalyst-host-vscode-v0.93.0.vsix) | Catalyst Studio — rules, journal and traceability for AI-assisted development |
 | `v0.92.0` | `>=0.54.0` | [`v0.92.0/manifest.json`](v0.92.0/manifest.json) | [`v0.92.0/catalyst-host-vscode-v0.92.0.vsix`](v0.92.0/catalyst-host-vscode-v0.92.0.vsix) | Catalyst Studio — rules, journal and traceability for AI-assisted development |
 | `v0.91.0` | `>=0.54.0` | [`v0.91.0/manifest.json`](v0.91.0/manifest.json) | [`v0.91.0/catalyst-host-vscode-v0.91.0.vsix`](v0.91.0/catalyst-host-vscode-v0.91.0.vsix) | Catalyst Studio — rules, journal and traceability for AI-assisted development |
 | `v0.90.0` | `>=0.54.0` | [`v0.90.0/manifest.json`](v0.90.0/manifest.json) | [`v0.90.0/catalyst-host-vscode-v0.90.0.vsix`](v0.90.0/catalyst-host-vscode-v0.90.0.vsix) | Catalyst Studio — rules, journal and traceability for AI-assisted development |
