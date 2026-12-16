@@ -6,6 +6,7 @@ This directory contains versioned releases of the Catalyst kernel (the module-in
 
 | Version | Manifest | Archive | Description |
 | ------- | -------- | ------- | ----------- |
+| `v0.137.6` | [`v0.137.6/manifest.json`](v0.137.6/manifest.json) | [`v0.137.6/kernel-v0.137.6.zip`](v0.137.6/kernel-v0.137.6.zip) | Catalyst kernel: the module-independent part of the framework (specifications, templates, definitions, and plugins). |
 | `v0.137.5` | [`v0.137.5/manifest.json`](v0.137.5/manifest.json) | [`v0.137.5/kernel-v0.137.5.zip`](v0.137.5/kernel-v0.137.5.zip) | Catalyst kernel: the module-independent part of the framework (specifications, templates, definitions, and plugins). |
 | `v0.137.4` | [`v0.137.4/manifest.json`](v0.137.4/manifest.json) | [`v0.137.4/kernel-v0.137.4.zip`](v0.137.4/kernel-v0.137.4.zip) | Catalyst kernel: the module-independent part of the framework (specifications, templates, definitions, and plugins). |
 | `v0.137.3` | [`v0.137.3/manifest.json`](v0.137.3/manifest.json) | [`v0.137.3/kernel-v0.137.3.zip`](v0.137.3/kernel-v0.137.3.zip) | Catalyst kernel: the module-independent part of the framework (specifications, templates, definitions, and plugins). |
