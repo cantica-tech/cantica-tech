@@ -1,0 +1,156 @@
+{
+  "id": "correlate-app",
+  "name": "correlate-app",
+  "version": "0.1.5",
+  "description": "Correlates container telemetry with service logs on one shared, clickable timeline; its Sump collects them.",
+  "sumpImage": "ghcr.io/cantica-tech/correlate-sump:0.1.5",
+  "release": "correlate-v0.1.5",
+  "files": [
+    {
+      "file": "correlate-app-0.1.5-linux-x86_64.AppImage",
+      "kind": "installer",
+      "system": "Linux",
+      "arch": "x86_64",
+      "size": 128815015,
+      "sha256": "7ddbcec0f684c2b2ead63ce5ca74a8f75acc004539b98c3a6f9eb8b351e674d2",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.5/correlate-app-0.1.5-linux-x86_64.AppImage"
+    },
+    {
+      "file": "correlate-app-0.1.5-win-x64.exe",
+      "kind": "installer",
+      "system": "Windows",
+      "arch": "x64",
+      "size": 111549805,
+      "sha256": "62195d889cdd3845a1ab3a74d0307078c1651d23c5751af2aadf88a57ca668dc",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.5/correlate-app-0.1.5-win-x64.exe"
+    },
+    {
+      "file": "correlate-app-0.1.5-mac-arm64.dmg",
+      "kind": "installer",
+      "system": "macOS",
+      "arch": "arm64",
+      "size": 134111167,
+      "sha256": "81f412f18656a0cdc184073185ff4b938f747b85924bf9dc3b57e0f696d503eb",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.5/correlate-app-0.1.5-mac-arm64.dmg"
+    },
+    {
+      "file": "correlate-app-0.1.5-mac-x64.dmg",
+      "kind": "installer",
+      "system": "macOS",
+      "arch": "x64",
+      "size": 137610135,
+      "sha256": "e7b81a898026f3a73b98a0f1ad61f5b2f73cae5757e1b82beed6735d5ae9a372",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.5/correlate-app-0.1.5-mac-x64.dmg"
+    },
+    {
+      "file": "correlate-sump-0.1.5-linux-amd64.tar",
+      "kind": "sump-image",
+      "system": "Linux (Docker)",
+      "arch": "amd64",
+      "size": 155604992,
+      "sha256": "125382e129b7018052ea04641262565b8a1a253e90ba11090ae000444d3ad46f",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.5/correlate-sump-0.1.5-linux-amd64.tar"
+    },
+    {
+      "file": "correlate-sump-0.1.5-linux-arm64.tar",
+      "kind": "sump-image",
+      "system": "Linux (Docker)",
+      "arch": "arm64",
+      "size": 151145984,
+      "sha256": "9566bd8932c0b495075e153ba6d5fa6407b0375a7de2b01e362a5a8d4bb6b819",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.5/correlate-sump-0.1.5-linux-arm64.tar"
+    }
+  ],
+  "archives": [
+    {
+      "of": "correlate-app-0.1.5-linux-x86_64.AppImage",
+      "parts": [
+        {
+          "file": "correlate-app-0.1.5-linux-x86_64.AppImage.zip.001",
+          "size": 99614720,
+          "sha256": "493cd7ea5d2b90d921b2628c32db55ca95cd62b4709329e4770b45130295c231"
+        },
+        {
+          "file": "correlate-app-0.1.5-linux-x86_64.AppImage.zip.002",
+          "size": 28617279,
+          "sha256": "86e1e7d149170b1a3f05d492d272e387dab31d163f7cdd328a0a51f3d32d66f6"
+        }
+      ]
+    },
+    {
+      "of": "correlate-app-0.1.5-mac-arm64.dmg",
+      "parts": [
+        {
+          "file": "correlate-app-0.1.5-mac-arm64.dmg.zip.001",
+          "size": 99614720,
+          "sha256": "68c98fa38bf909e471211e4cc89df0e7f4a39f03c76ed51ad2a0eaad7740a8f5"
+        },
+        {
+          "file": "correlate-app-0.1.5-mac-arm64.dmg.zip.002",
+          "size": 34166760,
+          "sha256": "ed60e8074dc94497c8f9bebf39c93e25a439e782ac7dc5b8a8cf98cca2a07f10"
+        }
+      ]
+    },
+    {
+      "of": "correlate-app-0.1.5-mac-x64.dmg",
+      "parts": [
+        {
+          "file": "correlate-app-0.1.5-mac-x64.dmg.zip.001",
+          "size": 99614720,
+          "sha256": "1b62a4c41c2a6ba04fa57c5d852377c0f8260746624e6c65edb8d34243e5cd73"
+        },
+        {
+          "file": "correlate-app-0.1.5-mac-x64.dmg.zip.002",
+          "size": 37676728,
+          "sha256": "36fb5010d3b05a66ee62012cd9479c4754e46662ecda071e78fbb65b2e4e579b"
+        }
+      ]
+    },
+    {
+      "of": "correlate-app-0.1.5-win-x64.exe",
+      "parts": [
+        {
+          "file": "correlate-app-0.1.5-win-x64.exe.zip.001",
+          "size": 99614720,
+          "sha256": "1948aee169090b3af9f3ad0a8a826d59427d7d1007e8394242b7abdc02fa9fd4"
+        },
+        {
+          "file": "correlate-app-0.1.5-win-x64.exe.zip.002",
+          "size": 11937767,
+          "sha256": "77515686bc537d8485083714a8b360eb51894a098d151bf350da4a0d14183c60"
+        }
+      ]
+    },
+    {
+      "of": "correlate-sump-0.1.5-linux-amd64.tar",
+      "parts": [
+        {
+          "file": "correlate-sump-0.1.5-linux-amd64.tar.zip.001",
+          "size": 99614720,
+          "sha256": "1f5427c1e9496bd720de459c61956673a8e603823941b3fc4c751c12f3776b29"
+        },
+        {
+          "file": "correlate-sump-0.1.5-linux-amd64.tar.zip.002",
+          "size": 54762254,
+          "sha256": "1757be60bf696d9f22b5cb93fe114951dfaf2911cc76ea7899fff558b73960ce"
+        }
+      ]
+    },
+    {
+      "of": "correlate-sump-0.1.5-linux-arm64.tar",
+      "parts": [
+        {
+          "file": "correlate-sump-0.1.5-linux-arm64.tar.zip.001",
+          "size": 99614720,
+          "sha256": "d579e9d05f9cc2e21640d5d0e737b25f276177889776adf110894879fc065a2c"
+        },
+        {
+          "file": "correlate-sump-0.1.5-linux-arm64.tar.zip.002",
+          "size": 50162619,
+          "sha256": "0732dd919131e44b9bddb45803639757b8f8702eeafa305d54d52c7c5ff71e01"
+        }
+      ]
+    }
+  ]
+}
