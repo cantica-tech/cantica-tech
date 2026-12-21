@@ -68,12 +68,12 @@
         {
           "file": "correlate-app-0.1.8-linux-x86_64.AppImage.zip.001",
           "size": 99614720,
-          "sha256": "4dab1adbbbf846b46d5c0b9df67c753cfffda0c3aaf9047dcdac91ce0df2da2c"
+          "sha256": "6a3a84cc38b615f9ad9335ba6eca0e2e3519858bf70d517d9e31613a241a192f"
         },
         {
           "file": "correlate-app-0.1.8-linux-x86_64.AppImage.zip.002",
           "size": 28621289,
-          "sha256": "c765746ef20fb860b6d4d6ede985132d4817f50a5deb06acb616562fce1ce3a1"
+          "sha256": "10551c76576045e9243235f6299b833a9a169e996af5702c9bb0f577b9db06ac"
         }
       ]
     },
@@ -83,12 +83,12 @@
         {
           "file": "correlate-app-0.1.8-mac-arm64.dmg.zip.001",
           "size": 99614720,
-          "sha256": "30d1c4b11dfe0046ce10be4656e9a50eb69375573b00ef889464d13d38ddeaaf"
+          "sha256": "ab65ca3c06ea9e42df48bd921b77608010969252ae737c1e23f3a43e621ef255"
         },
         {
           "file": "correlate-app-0.1.8-mac-arm64.dmg.zip.002",
           "size": 34170249,
-          "sha256": "2d8f6aac95ff002c4745f89525d171631c77c68eb157ff9c17fa3f3a2543db42"
+          "sha256": "d0efffcd785a5ab48717be1c6d7a7e0d59e7043854b2073fcae6e2882bf8cd05"
         }
       ]
     },
@@ -98,12 +98,12 @@
         {
           "file": "correlate-app-0.1.8-mac-x64.dmg.zip.001",
           "size": 99614720,
-          "sha256": "1d7943c53c19c78ea7296c488e6f1897611456311932ee3e0de7f9d5430f83ac"
+          "sha256": "d8f15fe7698fcf70d6acaaa60be31c5f26d528516c04b50f7c7ea8e4c3543940"
         },
         {
           "file": "correlate-app-0.1.8-mac-x64.dmg.zip.002",
           "size": 37684589,
-          "sha256": "d7a5f98e3ec26a2208b89ec093cd8773d2e88f4240add6a345a55f65ede19a5b"
+          "sha256": "05662c428939d9bef8db57daf9a6191077c3ae6da4d70f24472bee9740ef0245"
         }
       ]
     },
@@ -113,12 +113,12 @@
         {
           "file": "correlate-app-0.1.8-win-x64.exe.zip.001",
           "size": 99614720,
-          "sha256": "1172158b4d8e72c79624a459c0a156ac3fff2207905a38ec5d629d68d0dbcfb5"
+          "sha256": "963f039e8abf66a76aeb37eece96a600e8450ed92e5064879c4addb9b311d1e9"
         },
         {
           "file": "correlate-app-0.1.8-win-x64.exe.zip.002",
           "size": 11934784,
-          "sha256": "429dc50c8e0b19b157a479c10349ea0a5fd0760b3be14379cf062af9be594a2f"
+          "sha256": "a459827cb2b667a8029ecf25ac484b1469516e85e4ec268010fa5e97bb5eaef3"
         }
       ]
     },
@@ -128,12 +128,12 @@
         {
           "file": "correlate-sump-0.1.8-linux-amd64.tar.zip.001",
           "size": 99614720,
-          "sha256": "7e655bdbff3376c72b0b83223455e33ed1c1e3d39e746c1fc2e97209ab384c76"
+          "sha256": "1963cdfd49c90bc3ecd6d4f6e40984627e3cf4e94df3aeb0e5b5b96cd53537f4"
         },
         {
           "file": "correlate-sump-0.1.8-linux-amd64.tar.zip.002",
           "size": 54758732,
-          "sha256": "89cafb4a9dd16ccad0c3c7178227e9cdd9f9e86e52f9bb3da3f5e1df4becf68b"
+          "sha256": "5c331ce1756c1416293b15e94a655ce1b9763bb65e45e29dca51f9df6dbeaa41"
         }
       ]
     },
@@ -143,12 +143,12 @@
         {
           "file": "correlate-sump-0.1.8-linux-arm64.tar.zip.001",
           "size": 99614720,
-          "sha256": "8c96bfdf24ab13116122c1e465f0c10cbe3e3df7faac88f9008199db20b0a37c"
+          "sha256": "192378d50ba5ea02236cdf6dc6a15546b57f25a1366e8370debd4d87ec04dad6"
         },
         {
           "file": "correlate-sump-0.1.8-linux-arm64.tar.zip.002",
           "size": 50164247,
-          "sha256": "520dddd20f819c1af25ea98687a64e917324bd4e14af44cc5817917581d5f563"
+          "sha256": "67645c0e81d76a3edbecde13f3cd1acf5d1c6a765edcb368172a537f9686fa73"
         }
       ]
     }
