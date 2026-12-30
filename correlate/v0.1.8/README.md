@@ -41,8 +41,8 @@ flowchart LR
 
 1. **Get the image file for the host's architecture.** On the host,
    `uname -m` says which: `x86_64` takes `correlate-sump-0.1.8-linux-amd64.tar`, `aarch64` takes
-   `correlate-sump-0.1.8-linux-arm64.tar`. Download it from this release, or join and unzip its pieces
-   here (see below). Gzipping it is optional (`gzip correlate-sump-0.1.8-linux-amd64.tar`): `docker load`
+   `correlate-sump-0.1.8-linux-arm64.tar`. Download it from this release.
+   Gzipping it is optional (`gzip correlate-sump-0.1.8-linux-amd64.tar`): `docker load`
    reads `.tar` and `.tar.gz` alike. A file you make yourself must hold
    exactly one named image: `docker save ghcr.io/cantica-tech/correlate-sump:0.1.8 | gzip >
    correlate-sump-0.1.8.tar.gz`, from the image's name, not its ID.
@@ -88,21 +88,3 @@ flowchart LR
    | load the image file on the host | No named image or several in the file, a damaged file, or a full disk | Save it again by name; `df -h` on the host |
    | start the Sump | No Compose plugin, or the other architecture's image | `docker compose version`; `uname -m` |
    | wait for the Sump | The container started but is not healthy | `docker compose -p correlate-sump logs` on the host |
-
-## The zips in this folder
-
-Each file above, zipped; a zip over 95 MB is cut into numbered pieces
-(`.001`, `.002`, ...). Download every piece of one file into one folder,
-then open its `.001` with 7-Zip, which joins them; or join them and unzip:
-`cat <name>.zip.0* > <name>.zip && unzip <name>.zip` (macOS, Linux), or
-`copy /b <name>.zip.001+<name>.zip.002 <name>.zip` (Windows, every piece in
-order).
-
-| File | Pieces |
-| ---- | ----- |
-| `correlate-app-0.1.8-linux-x86_64.AppImage` | [`correlate-app-0.1.8-linux-x86_64.AppImage.zip.001`](correlate-app-0.1.8-linux-x86_64.AppImage.zip.001), [`correlate-app-0.1.8-linux-x86_64.AppImage.zip.002`](correlate-app-0.1.8-linux-x86_64.AppImage.zip.002) |
-| `correlate-app-0.1.8-mac-arm64.dmg` | [`correlate-app-0.1.8-mac-arm64.dmg.zip.001`](correlate-app-0.1.8-mac-arm64.dmg.zip.001), [`correlate-app-0.1.8-mac-arm64.dmg.zip.002`](correlate-app-0.1.8-mac-arm64.dmg.zip.002) |
-| `correlate-app-0.1.8-mac-x64.dmg` | [`correlate-app-0.1.8-mac-x64.dmg.zip.001`](correlate-app-0.1.8-mac-x64.dmg.zip.001), [`correlate-app-0.1.8-mac-x64.dmg.zip.002`](correlate-app-0.1.8-mac-x64.dmg.zip.002) |
-| `correlate-app-0.1.8-win-x64.exe` | [`correlate-app-0.1.8-win-x64.exe.zip.001`](correlate-app-0.1.8-win-x64.exe.zip.001), [`correlate-app-0.1.8-win-x64.exe.zip.002`](correlate-app-0.1.8-win-x64.exe.zip.002) |
-| `correlate-sump-0.1.8-linux-amd64.tar` | [`correlate-sump-0.1.8-linux-amd64.tar.zip.001`](correlate-sump-0.1.8-linux-amd64.tar.zip.001), [`correlate-sump-0.1.8-linux-amd64.tar.zip.002`](correlate-sump-0.1.8-linux-amd64.tar.zip.002) |
-| `correlate-sump-0.1.8-linux-arm64.tar` | [`correlate-sump-0.1.8-linux-arm64.tar.zip.001`](correlate-sump-0.1.8-linux-arm64.tar.zip.001), [`correlate-sump-0.1.8-linux-arm64.tar.zip.002`](correlate-sump-0.1.8-linux-arm64.tar.zip.002) |
