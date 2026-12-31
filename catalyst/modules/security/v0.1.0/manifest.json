@@ -1,0 +1,8 @@
+{
+  "id": "security",
+  "name": "Security Module",
+  "version": "0.1.0",
+  "description": "A process module with one purpose, having existing, mostly open-source, tools check what a project produces for vulnerabilities, secrets and unsafe settings, and keeping what they find as records people decide on; it detects nothing itself. Beside any other module, or alone in a criterion.",
+  "kernelVersion": ">=0.143.0",
+  "frameworkVersion": ">=0.143.0"
+}
