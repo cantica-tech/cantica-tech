@@ -6,10 +6,11 @@ link; the installers themselves are the assets of the release
 `correlate-v<version>` of this repository (GitHub keeps no file over 100 MB
 in git).
 
-To install a Sump on a remote host over SSH from an image file, see [Install a Sump on a remote host over SSH](v0.1.16/README.md#install-a-sump-on-a-remote-host-over-ssh).
+To install a Sump on a remote host over SSH from an image file, see [Install a Sump on a remote host over SSH](v0.1.18/README.md#install-a-sump-on-a-remote-host-over-ssh).
 
 | Version | Install | Manifest | Sump image |
 | ------- | ------- | -------- | ---------- |
+| `v0.1.18` | [`v0.1.18/README.md`](v0.1.18/README.md) | [`v0.1.18/manifest.json`](v0.1.18/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.18` |
 | `v0.1.16` | [`v0.1.16/README.md`](v0.1.16/README.md) | [`v0.1.16/manifest.json`](v0.1.16/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.16` |
 | `v0.1.15` | [`v0.1.15/README.md`](v0.1.15/README.md) | [`v0.1.15/manifest.json`](v0.1.15/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.15` |
 | `v0.1.14` | [`v0.1.14/README.md`](v0.1.14/README.md) | [`v0.1.14/manifest.json`](v0.1.14/manifest.json) | `ghcr.io/cantica-tech/correlate-sump:0.1.14` |
