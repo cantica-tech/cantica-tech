@@ -1,0 +1,64 @@
+{
+  "id": "correlate-app",
+  "name": "correlate-app",
+  "version": "0.1.26",
+  "description": "Correlates container telemetry with service logs on one shared, clickable timeline; its Sump collects them.",
+  "sumpImage": "ghcr.io/cantica-tech/correlate-sump:0.1.26",
+  "release": "correlate-v0.1.26",
+  "files": [
+    {
+      "file": "correlate-app-0.1.26-linux-x86_64.AppImage",
+      "kind": "installer",
+      "system": "Linux",
+      "arch": "x86_64",
+      "size": 129581599,
+      "sha256": "2340a29001948207b162b95bf83cd4095202f5c941ad8d953755540c620916fe",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.26/correlate-app-0.1.26-linux-x86_64.AppImage"
+    },
+    {
+      "file": "correlate-app-0.1.26-win-x64.exe",
+      "kind": "installer",
+      "system": "Windows",
+      "arch": "x64",
+      "size": 111868134,
+      "sha256": "93145db280eb65be93ed05125f67730a890d657c50517d025033ed22fdffd297",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.26/correlate-app-0.1.26-win-x64.exe"
+    },
+    {
+      "file": "correlate-app-0.1.26-mac-arm64.dmg",
+      "kind": "installer",
+      "system": "macOS",
+      "arch": "arm64",
+      "size": 134825494,
+      "sha256": "2b01b911b915d8fec3571e6a6a648652bf76969d5cd1e06e455ecf7e1a9d6859",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.26/correlate-app-0.1.26-mac-arm64.dmg"
+    },
+    {
+      "file": "correlate-app-0.1.26-mac-x64.dmg",
+      "kind": "installer",
+      "system": "macOS",
+      "arch": "x64",
+      "size": 138368776,
+      "sha256": "bb426d8cfe380666a587bf2c27ed34dfffc41c249547cf14eb22c5b2551c3fd6",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.26/correlate-app-0.1.26-mac-x64.dmg"
+    },
+    {
+      "file": "correlate-sump-0.1.26-linux-amd64.tar",
+      "kind": "sump-image",
+      "system": "Linux (Docker)",
+      "arch": "amd64",
+      "size": 155644928,
+      "sha256": "9e732866c38292184cba2dd3fbfd988304291dac0f69dba78361a6f6e0382e0f",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.26/correlate-sump-0.1.26-linux-amd64.tar"
+    },
+    {
+      "file": "correlate-sump-0.1.26-linux-arm64.tar",
+      "kind": "sump-image",
+      "system": "Linux (Docker)",
+      "arch": "arm64",
+      "size": 151181312,
+      "sha256": "fd8772e08bbf2647bf3958fba45c1271fb2b9088f4740a4d8be70791e477cd3d",
+      "url": "https://github.com/cantica-tech/cantica-tech/releases/download/correlate-v0.1.26/correlate-sump-0.1.26-linux-arm64.tar"
+    }
+  ]
+}
